@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none">
+  <!-- 꼬리 -->
+  <path d="M140 180 Q175 160 180 130 Q185 100 165 95" stroke="#f9ca24" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- 몸통 -->
+  <ellipse cx="100" cy="160" rx="55" ry="48" fill="#f9ca24"/>
+  <!-- 머리 -->
+  <circle cx="100" cy="95" r="42" fill="#f9ca24"/>
+  <!-- 귀 왼쪽 -->
+  <polygon points="62,62 52,25 82,52" fill="#f9ca24"/>
+  <polygon points="64,60 57,32 80,54" fill="#f0932b"/>
+  <!-- 귀 오른쪽 -->
+  <polygon points="138,62 148,25 118,52" fill="#f9ca24"/>
+  <polygon points="136,60 143,32 120,54" fill="#f0932b"/>
+  <!-- 얼굴 무늬 -->
+  <ellipse cx="100" cy="105" rx="28" ry="22" fill="#fde68a" opacity="0.6"/>
+  <!-- 눈 왼쪽 -->
+  <ellipse cx="84" cy="90" rx="8" ry="9" fill="#1a1a2e"/>
+  <circle cx="86" cy="88" r="3" fill="white"/>
+  <!-- 눈 오른쪽 -->
+  <ellipse cx="116" cy="90" rx="8" ry="9" fill="#1a1a2e"/>
+  <circle cx="118" cy="88" r="3" fill="white"/>
+  <!-- 코 -->
+  <polygon points="100,103 96,108 104,108" fill="#f0932b"/>
+  <!-- 입 -->
+  <path d="M96,108 Q100,114 104,108" stroke="#c0392b" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <!-- 수염 왼쪽 -->
+  <line x1="60" y1="105" x2="90" y2="108" stroke="#1a1a2e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="58" y1="112" x2="90" y2="112" stroke="#1a1a2e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="60" y1="119" x2="90" y2="116" stroke="#1a1a2e" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- 수염 오른쪽 -->
+  <line x1="140" y1="105" x2="110" y2="108" stroke="#1a1a2e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="142" y1="112" x2="110" y2="112" stroke="#1a1a2e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="140" y1="119" x2="110" y2="116" stroke="#1a1a2e" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- 앞발 왼쪽 -->
+  <ellipse cx="72" cy="205" rx="18" ry="12" fill="#f9ca24"/>
+  <!-- 앞발 오른쪽 -->
+  <ellipse cx="128" cy="205" rx="18" ry="12" fill="#f9ca24"/>
+  <!-- 발가락 왼쪽 -->
+  <ellipse cx="63" cy="208" rx="6" ry="5" fill="#fde68a"/>
+  <ellipse cx="72" cy="210" rx="6" ry="5" fill="#fde68a"/>
+  <ellipse cx="81" cy="208" rx="6" ry="5" fill="#fde68a"/>
+  <!-- 발가락 오른쪽 -->
+  <ellipse cx="119" cy="208" rx="6" ry="5" fill="#fde68a"/>
+  <ellipse cx="128" cy="210" rx="6" ry="5" fill="#fde68a"/>
+  <ellipse cx="137" cy="208" rx="6" ry="5" fill="#fde68a"/>
+</svg>
